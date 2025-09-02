@@ -78,6 +78,23 @@ const cardVariants = {
     },
 };
 
+const HighlightNumbers = ({ text }: { text: string }) => {
+    const parts = text.split(/(USD\s[\d,.]+\s\w+|\d[\d,.]*%|\d{4})/g);
+    return (
+      <>
+        {parts.map((part, i) =>
+          /^(USD\s[\d,.]+\s\w+|\d[\d,.]*%|\d{4})$/.test(part) ? (
+            <span key={i} className="text-primary font-semibold">
+              {part}
+            </span>
+          ) : (
+            part
+          )
+        )}
+      </>
+    );
+};
+
 const AssetClassDeepDive = () => {
     
   return (
@@ -141,7 +158,9 @@ const AssetClassDeepDive = () => {
                                     <CardTitle className={`text-lg font-body font-semibold ${asset.video ? 'text-primary' : ''}`}>{item.headline}</CardTitle>
                                 </CardHeader>
                                 <CardContent>
-                                    <p className={`${asset.video ? 'text-white/80' : 'text-muted-foreground'} text-sm leading-relaxed`}>{item.body}</p>
+                                    <p className={`${asset.video ? 'text-white/80' : 'text-muted-foreground'} text-sm leading-relaxed`}>
+                                        <HighlightNumbers text={item.body} />
+                                    </p>
                                 </CardContent>
                                 </Card>
                             </motion.div>
