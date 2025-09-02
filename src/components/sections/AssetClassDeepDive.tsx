@@ -138,7 +138,7 @@ const AssetClassDeepDive = () => {
                             >
                                 <Card className={`h-full border-transparent hover:border-primary/30 shadow-md transition-all duration-300 ${asset.video ? 'bg-background/10 text-white border-white/20 hover:border-white/50' : 'bg-background/50'}`}>
                                 <CardHeader>
-                                    <CardTitle className={`text-lg font-body font-semibold ${asset.video ? 'text-white' : ''}`}>{item.headline}</CardTitle>
+                                    <CardTitle className={`text-lg font-body font-semibold ${asset.video ? 'text-primary' : ''}`}>{item.headline}</CardTitle>
                                 </CardHeader>
                                 <CardContent>
                                     <p className={`${asset.video ? 'text-white/80' : 'text-muted-foreground'} text-sm leading-relaxed`}>{item.body}</p>
