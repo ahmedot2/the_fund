@@ -99,7 +99,7 @@ const HeroSection = () => {
           <span className="text-primary font-semibold">
             H.E. Sheikh Jabr Bin Jasim Bin Thani Al Thani
           </span>{' '}
-          | August 2025
+          | THE ARK
         </p>
       </motion.div>
       <ScrollIndicator text="Discover the Proposal" />
