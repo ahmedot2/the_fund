@@ -96,7 +96,6 @@ const HeroSection = () => {
         transition={{ delay: 2, duration: 1 }}
       >
         <p>
-          Presented by{' '}
           <span className="text-primary font-semibold">
             H.E. Sheikh Jabr Bin Jasim Bin Thani Al Thani
           </span>{' '}
