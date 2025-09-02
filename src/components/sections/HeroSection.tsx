@@ -79,7 +79,7 @@ const HeroSection = () => {
         </motion.h1>
 
         <motion.h2
-          className="mt-6 max-w-3xl font-body text-xl md:text-2xl text-white/90"
+          className="mt-6 max-w-3xl font-body text-xl md:text-2xl text-primary"
           variants={itemVariants}
         >
           A Global, Multi-Strategy Vehicle to Secure Future Alpha in Frontier Technologies
